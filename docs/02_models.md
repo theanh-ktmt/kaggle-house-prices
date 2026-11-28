@@ -8,25 +8,25 @@ $$\hat y_i=b+\sum_{j=1}^{p}w_jx_{ij}$$
 
 $x_{ij}$ is feature $j$ for house $i$, $w_j$ is its learned coefficient, $b$ is the intercept, and $p$ is the number of encoded features. Ordinary least squares chooses weights to minimize the residual sum of squares:
 
-$$\operatorname{RSS}(w,b)=\sum_{i=1}^{n}(y_i-\hat y_i)^2$$
+$$\mathrm{RSS}(w,b)=\sum_{i=1}^{n}(y_i-\hat y_i)^2$$
 
 If many predictors overlap, coefficients can become unstable. Regularization adds a penalty for large coefficients.
 
 ### Ridge (L2)
 
-$$\operatorname{Objective}_{Ridge}=\operatorname{RSS}+\alpha\sum_jw_j^2$$
+$$\mathrm{Objective}_{Ridge}=\mathrm{RSS}+\alpha\sum_jw_j^2$$
 
 The squared penalty shrinks coefficients toward zero but usually does not remove them entirely. This is often stable when predictors are correlated, such as several measurements of house area.
 
 ### Lasso (L1)
 
-$$\operatorname{Objective}_{Lasso}=\operatorname{RSS}+\alpha\sum_j|w_j|$$
+$$\mathrm{Objective}_{Lasso}=\mathrm{RSS}+\alpha\sum_j|w_j|$$
 
 The absolute-value penalty can make some coefficients exactly zero, acting as a simple form of feature selection. When predictors are highly correlated, the particular one retained can be unstable.
 
 ### ElasticNet
 
-$$\operatorname{Objective}_{ElasticNet}=\operatorname{RSS}+\alpha\left[r\sum_j|w_j|+\frac{1-r}{2}\sum_jw_j^2\right]$$
+$$\mathrm{Objective}_{ElasticNet}=\mathrm{RSS}+\alpha\left[r\sum_j|w_j|+\frac{1-r}{2}\sum_jw_j^2\right]$$
 
 `r` is `l1_ratio`: `r=1` is Lasso-like; `r=0` is Ridge-like. `alpha` controls overall penalty strength. Larger `alpha` means more shrinkage. Libraries may normalize the loss differently, but the role of the penalties is the same.
 
@@ -52,7 +52,7 @@ $h_m$ is the newly added tree, and $\eta$ (`learning_rate`) controls its contrib
 
 XGBoost minimizes prediction error while penalizing complex trees. A simplified objective is
 
-$$\operatorname{Objective}=\sum_iL(y_i,\hat y_i)+\sum_m\Omega(h_m)$$
+$$\mathrm{Objective}=\sum_iL(y_i,\hat y_i)+\sum_m\Omega(h_m)$$
 
 $L$ measures prediction error; $\Omega$ penalizes tree complexity. This project uses squared error on log prices. HistGradientBoosting is another boosting model; it bins numeric values to find splits efficiently.
 

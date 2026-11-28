@@ -16,7 +16,7 @@ This reduces the influence of the most expensive houses during squared-error fit
 
 The competition uses **Root Mean Squared Logarithmic Error**:
 
-$$\operatorname{RMSLE}=\sqrt{\frac{1}{n}\sum_{i=1}^{n}\left[\ln(1+\hat y_i)-\ln(1+y_i)\right]^2}$$
+$$\mathrm{RMSLE}=\sqrt{\frac{1}{n}\sum_{i=1}^{n}\left[\ln(1+\hat y_i)-\ln(1+y_i)\right]^2}$$
 
 - $y_i$: actual price for house $i$.
 - $\hat y_i$: predicted price.

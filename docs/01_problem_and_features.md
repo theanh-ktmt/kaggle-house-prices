@@ -2,7 +2,7 @@
 
 ## The prediction task
 
-For house $i$, the input features are $x_i$ and the observed price is $y_i=\text{SalePrice}_i$. This is **regression**: learn a function $f$ that predicts a number,
+For house $i$, the input features are $x_i$ and the observed price is $y_i=\mathrm{SalePrice}_i$. This is **regression**: learn a function $f$ that predicts a number,
 
 $$\hat y_i=f(x_i)$$
 
@@ -34,6 +34,6 @@ These steps are fit inside each CV training fold. For example, the validation fo
 
 The `log1p` transform is
 
-$$\operatorname{log1p}(x)=\ln(1+x)$$
+$$\mathrm{log1p}(x)=\ln(1+x)$$
 
 It compresses large positive values. For example, doubling a small area and doubling a large area create similar changes on the log scale. This can help when a feature such as lot area has a long right tail. The transform is only applied to selected non-negative area/value columns in these experiments.
