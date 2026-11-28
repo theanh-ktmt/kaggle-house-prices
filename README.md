@@ -8,7 +8,7 @@ A reproducible study of feature engineering, regression models, and RMSLE for Ka
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-modeling-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-[Setup](#setup) &middot; [Workflow](#workflow) &middot; [Results](#results) &middot; [Experiments](exps/README.md) &middot; [Concepts](docs/concepts.md)
+[Setup](#setup) &middot; [Workflow](#workflow) &middot; [Results](#results) &middot; [Experiments](exps/README.md) &middot; [Concepts](docs/README.md)
 
 </div>
 
