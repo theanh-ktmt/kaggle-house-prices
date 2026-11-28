@@ -8,7 +8,7 @@ A reproducible study of feature engineering, regression models, and RMSLE for Ka
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-modeling-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-[Setup](#setup) &middot; [Workflow](#workflow) &middot; [Results](#results) &middot; [Experiments](exps/README.md)
+[Setup](#setup) &middot; [Workflow](#workflow) &middot; [Results](#results) &middot; [Experiments](exps/README.md) &middot; [Concepts](docs/concepts.md)
 
 </div>
 
@@ -47,7 +47,7 @@ Log transforms with house-level aggregates gave the strongest Ridge feature set.
 | XGBoost baseline | 0.12752 |
 | XGBoost tuned | **0.12540** |
 
-Scores are from the public leaderboard and may not reflect private leaderboard performance. Submission files are in [`outputs/submissions/`](outputs/submissions/); [`exps/05_create_submissions.py`](exps/05_create_submissions.py) reproduces them by fitting on all labeled rows.
+Scores are from the public leaderboard and may not reflect private leaderboard performance. Submission files are in [`submissions/`](submissions/); [`exps/05_create_submissions.py`](exps/05_create_submissions.py) reproduces them by fitting on all labeled rows.
 
 See [`exps/README.md`](exps/README.md) for feature ablations, model comparisons, and tuning details.
 
@@ -65,6 +65,7 @@ data/raw/        Competition files (download separately; ignored by Git)
 data/processed/  Reproducible train/validation split (ignored by Git)
 eda.ipynb        Field guide and exploratory analysis
 exps/            Numbered experiments and result notes
-outputs/         Kaggle submission files
+submissions/     Kaggle submission files
 scripts/         Shared preprocessing and data splitting
+docs/            High-level explanations of methods and metrics
 ```

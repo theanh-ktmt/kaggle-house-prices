@@ -11,7 +11,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 from ames_utils import add_engineered_features, make_price_model
 
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
-OUTPUT_DIR = PROJECT_ROOT / "outputs" / "submissions"
+OUTPUT_DIR = PROJECT_ROOT / "submissions"
 FEATURE_VARIANT = "log_aggregates"
 
 
